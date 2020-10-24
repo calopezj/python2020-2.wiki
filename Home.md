@@ -7,7 +7,7 @@ Welcome to the python2020-2 wiki!
 a=open('data.csv','r').readlines()
 
 
-## 2 - splitear por tab:
+## 2 - Split por tab:
 a=[row.split('\t') for row in a]
 
 
@@ -22,7 +22,7 @@ for key in miDic.keys():
 
 
 
-## 4 - Llevar csv a un diccionarios, y agrupar por año (contando registros)
+## 4 - Ejemplo: Llevar csv a un diccionarios, y agrupar por año (contando registros)
 
 file = open('data.csv', 'r').readlines()
 for l in file:
@@ -45,7 +45,7 @@ print(result)
 
 
 
-## 5 - Ejericio
+## 5 - Ejercicio propuesto
 
 file = open('data.csv', 'r').readlines()
 file = [row[0:-1] for row in file]
